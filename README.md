@@ -1,4 +1,4 @@
-# Lab Assignment 3: Kerberos Under Partial Compromise using Schnorr Multi-Signatures
+# Kerberos Under Partial Compromise using Schnorr Multi-Signatures
 
 **CS5.470 — System and Network Security**  
 **IIIT Hyderabad**  
